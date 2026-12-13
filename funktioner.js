@@ -2,7 +2,7 @@
 
 
 function mousePressed() {
-  konfetti();
+  confetti();
 }
 
 
